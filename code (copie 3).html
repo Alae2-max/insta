@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aura | Welcome</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #0b1326;
+            overflow: hidden;
+        }
+
+        .neon-glow {
+            box-shadow: 0 0 20px rgba(208, 188, 255, 0.3), 0 0 40px rgba(76, 215, 246, 0.1);
+        }
+
+        .glass-border {
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        @keyframes pulse-aura {
+            0%, 100% { opacity: 0.4; transform: scale(1); }
+            50% { opacity: 0.6; transform: scale(1.05); }
+        }
+
+        .animate-aura {
+            animation: pulse-aura 8s ease-in-out infinite;
+        }
+
+        .social-btn-hover:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-2px);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-primary": "#6d3bd7",
+                        "tertiary": "#ffafd3",
+                        "on-tertiary-fixed-variant": "#85145a",
+                        "on-secondary-fixed": "#001f26",
+                        "on-primary-fixed-variant": "#5516be",
+                        "surface-container-highest": "#2d3449",
+                        "on-primary-fixed": "#23005c",
+                        "primary-container": "#a078ff",
+                        "surface-container-low": "#131b2e",
+                        "on-tertiary": "#620040",
+                        "secondary-fixed-dim": "#4cd7f6",
+                        "tertiary-container": "#e364a7",
+                        "primary-fixed-dim": "#d0bcff",
+                        "surface": "#0b1326",
+                        "outline-variant": "#494454",
+                        "on-tertiary-fixed": "#3d0026",
+                        "surface-bright": "#31394d",
+                        "surface-container-high": "#222a3d",
+                        "surface-container-lowest": "#060e20",
+                        "surface-tint": "#d0bcff",
+                        "secondary-container": "#03b5d3",
+                        "error-container": "#93000a",
+                        "on-secondary-container": "#00424e",
+                        "on-error-container": "#ffdad6",
+                        "secondary-fixed": "#acedff",
+                        "outline": "#958ea0",
+                        "on-tertiary-container": "#560038",
+                        "on-secondary-fixed-variant": "#004e5c",
+                        "surface-variant": "#2d3449",
+                        "on-background": "#dae2fd",
+                        "on-surface-variant": "#cbc3d7",
+                        "secondary": "#4cd7f6",
+                        "primary": "#d0bcff",
+                        "inverse-on-surface": "#283044",
+                        "on-primary-container": "#340080",
+                        "surface-dim": "#0b1326",
+                        "on-surface": "#dae2fd",
+                        "on-error": "#690005",
+                        "on-primary": "#3c0091",
+                        "on-secondary": "#003640",
+                        "surface-container": "#171f33",
+                        "primary-fixed": "#e9ddff",
+                        "inverse-surface": "#dae2fd",
+                        "error": "#ffb4ab",
+                        "tertiary-fixed-dim": "#ffafd3",
+                        "tertiary-fixed": "#ffd8e7",
+                        "background": "#0b1326"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-lg": "32px",
+                        "margin-desktop": "64px",
+                        "radius-interface": "24px",
+                        "stack-xs": "4px",
+                        "stack-md": "16px",
+                        "margin-mobile": "20px",
+                        "gutter": "24px",
+                        "stack-sm": "8px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "display-lg-mobile": ["Plus Jakarta Sans"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "title-lg": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-md-mobile": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["56px", {"lineHeight": "64px", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "letterSpacing": "0", "fontWeight": "400"}],
+                        "display-lg-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0", "fontWeight": "400"}],
+                        "headline-md-mobile": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen relative flex items-center justify-center">
+<!-- Background Layer with Shaders and Effects -->
+<div class="fixed inset-0 z-0 overflow-hidden">
+<!-- Main Cinematic Background Image -->
+<div class="absolute inset-0 z-0 bg-cover bg-center grayscale brightness-[0.2]" data-alt="A wide, cinematic shot of a futuristic minimalist architectural space with curved obsidian walls and soft, ambient glowing lights. The scene is shrouded in a mysterious dark fog with subtle hints of violet and cyan reflecting off polished surfaces. The mood is highly exclusive, quiet, and technologically advanced, echoing a high-end luxury aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB5DSmsVmqKE7SmFnN1iWjDjJYc7BZJP0QkwJ7mRQ3ozZyTyOm5YEfT32T_8I1C6DdcFdjN8RJWhE1X1rnx1-72g5qWJsGTH7gHTwFD-RqdvvuwzIGjPDnEY2Yy0AYWv3jUNEYzmyF51pSBZ7lMKYb5ACriVr9ibgdCrkXXGf3eiRdwX13qObKgp49qNHMrM8JGaCXVYU3YG_V7nCFW0xQi6PvTsxy-NSSbToGGp6cF4X_q86dJUfmdTIad9keibO3ShwaLaqyhpEo')">
+</div>
+<!-- Neon Aurora Mesh Gradient (Shader Simulation) -->
+<div class="absolute inset-0 z-10 opacity-40 mix-blend-screen animate-aura">
+<div class="absolute top-[-10%] left-[-10%] w-[60%] h-[60%] bg-primary filter blur-[120px] rounded-full opacity-30"></div>
+<div class="absolute bottom-[-10%] right-[-10%] w-[60%] h-[60%] bg-secondary filter blur-[120px] rounded-full opacity-20"></div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[40%] h-[40%] bg-tertiary filter blur-[160px] rounded-full opacity-10"></div>
+</div>
+<!-- Subtle Animated Noise Overlay -->
+<div class="absolute inset-0 z-20 opacity-[0.03] pointer-events-none bg-[url('https://grainy-gradients.vercel.app/noise.svg')]"></div>
+</div>
+<!-- Onboarding Navigation Filter Applied: No TopAppBar or BottomNav for Transactional Screen -->
+<!-- Main Content Canvas -->
+<main class="relative z-30 w-full max-w-container-max px-margin-mobile md:px-margin-desktop flex flex-col items-center justify-center text-center space-y-12">
+<!-- Identity / Logo Section -->
+<div class="space-y-4">
+<div class="flex items-center justify-center space-x-3 mb-8">
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">
+                    blur_on
+                </span>
+<span class="font-display-lg text-display-lg-mobile md:text-display-lg font-bold bg-clip-text text-transparent bg-gradient-to-r from-primary via-secondary to-tertiary tracking-tighter">
+                    Aura
+                </span>
+</div>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface leading-tight">
+                Welcome to <span class="text-primary italic font-medium">Aura</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl mx-auto opacity-80">
+                Experience the next evolution of social intelligence. Curated, connected, and completely yours.
+            </p>
+</div>
+<!-- Primary Action -->
+<div class="w-full max-w-sm space-y-8">
+<button class="group relative w-full py-5 px-8 rounded-full overflow-hidden transition-all duration-300 active:scale-95">
+<!-- Button Background with Neon Aurora Gradient -->
+<div class="absolute inset-0 bg-gradient-to-r from-primary via-secondary to-tertiary opacity-90 group-hover:opacity-100 transition-opacity"></div>
+<!-- Glass Overlay -->
+<div class="absolute inset-[1px] rounded-full bg-black/10 backdrop-blur-sm"></div>
+<!-- Shine Effect -->
+<div class="absolute inset-0 bg-gradient-to-tr from-white/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<span class="relative z-10 font-title-lg text-title-lg text-on-primary-container flex items-center justify-center space-x-2">
+<span>Get Started</span>
+<span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span>
+</span>
+</button>
+<!-- Divider -->
+<div class="flex items-center space-x-4">
+<div class="h-[1px] flex-1 bg-gradient-to-r from-transparent to-white/10"></div>
+<span class="font-label-md text-label-md text-on-surface-variant/40 uppercase tracking-widest">Connect with</span>
+<div class="h-[1px] flex-1 bg-gradient-to-l from-transparent to-white/10"></div>
+</div>
+<!-- Social Logins -->
+<div class="flex justify-center space-x-6">
+<!-- Apple -->
+<button class="social-btn-hover w-16 h-16 rounded-full flex items-center justify-center glass-border bg-white/5 backdrop-blur-md transition-all duration-300">
+<svg class="w-6 h-6 text-white" fill="currentColor" viewbox="0 0 24 24">
+<path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2.003-.156-3.303 1.091-4.21 1.091zM15.53 4.5c.843-1.012 1.4-2.427 1.245-3.828-1.207.051-2.662.804-3.532 1.817-.779.883-1.453 2.337-1.271 3.7.135.105 1.701.182 2.784-1.689z"></path>
+</svg>
+</button>
+<!-- Google -->
+<button class="social-btn-hover w-16 h-16 rounded-full flex items-center justify-center glass-border bg-white/5 backdrop-blur-md transition-all duration-300">
+<svg class="w-6 h-6" viewbox="0 0 24 24">
+<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
+<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
+<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"></path>
+<path d="M12 5.38c1.62 0 3.06.56 4.21 1.66l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"></path>
+</svg>
+</button>
+</div>
+</div>
+</main>
+<!-- Bottom Aesthetic Footer (Floating Detail) -->
+<div class="fixed bottom-12 z-30 w-full flex justify-center px-margin-mobile">
+<div class="flex items-center space-x-2 text-on-surface-variant/40 font-label-md text-label-md">
+<span class="material-symbols-outlined text-[12px]">verified_user</span>
+<span>Secure Enterprise Encryption</span>
+</div>
+</div>
+<!-- Micro-interaction Scripts -->
+<script>
+        document.addEventListener('mousemove', (e) => {
+            const x = e.clientX / window.innerWidth;
+            const y = e.clientY / window.innerHeight;
+            
+            // Subtle movement of the aura mesh based on cursor
+            const aura = document.querySelector('.animate-aura');
+            if(aura) {
+                aura.style.transform = `translate(${x * 20}px, ${y * 20}px)`;
+            }
+        });
+
+        // Add haptic-like feel to buttons
+        const buttons = document.querySelectorAll('button');
+        buttons.forEach(btn => {
+            btn.addEventListener('mouseenter', () => {
+                // Light flicker effect on hover
+                btn.style.filter = 'brightness(1.2)';
+                setTimeout(() => btn.style.filter = 'brightness(1)', 50);
+            });
+        });
+    </script>
+</body></html>
